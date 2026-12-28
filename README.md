@@ -4,7 +4,7 @@ AI agent engineering · Local-first AI · Intelligent automation · Software eng
 
 I am an applied generative AI engineer in training, developing practical agent systems and engineering infrastructure through ATLABOS. My focus is on combining deterministic software, local AI models, structured workflows and explicit verification to build useful, maintainable systems.
 
-## Featured project
+## Featured projects
 
 ### [NEXO — Local-First AI Gateway](nexo/)
 
@@ -18,6 +18,19 @@ A local engineering gateway that routes requests to deterministic tools, special
 
 - [Engineering case study and architecture](nexo/)
 - [Technical evidence and validation boundaries](nexo/technical-evidence.md)
+
+### [Invoice Extraction & Validation Engine](invoice-engine/)
+
+A local document-engineering pipeline for invoice field and line-item extraction, page-aware OCR, exact decimal validation, human review and structured exports.
+
+![Invoice extraction engineering evidence](invoice-engine/media/technical-evidence.png)
+
+**97.2% main fields · 98.6% line-number F1 · 0.9 s median document latency**
+
+*Recorded on the V2.1 PDF route at the December 26, 2026 milestone: 48 synthetic documents, including 10 scans. These are not customer accuracy or production performance claims. Later versions and their separate quality-gate results are documented below.*
+
+- [Engineering case study and architecture](invoice-engine/)
+- [Technical evidence and validation boundaries](invoice-engine/technical-evidence.md)
 
 ## Engineering interests
 
