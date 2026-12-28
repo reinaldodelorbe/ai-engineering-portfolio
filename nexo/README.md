@@ -4,6 +4,10 @@
 
 NEXO is an implemented internal engineering gateway that provides a single local interface to deterministic tools, specialist engines and AI models. It is designed to reduce unnecessary reliance on language models for tasks that can be solved with exact computation, while keeping model-assisted work subject to verification.
 
+![NEXO inventory, test results and benchmark dashboard](media/technical-evidence.png)
+
+*Recorded engineering evidence; benchmark sets have distinct scopes and are not summed.*
+
 ## Project at a glance
 
 | Capability | Recorded inventory (December 27, 2026) |
@@ -22,6 +26,10 @@ AI engineering workflows often mix exact operations—arithmetic, structured dat
 NEXO addresses this by discovering admitted local capabilities, checking for a valid reusable result, selecting suitable resources and recording execution outcomes.
 
 ## Architecture
+
+![Conceptual NEXO architecture map](media/architecture-map.jpg)
+
+*Illustrative architecture diagram generated from project documentation using NotebookLM. Resource bands are logical groupings, not a claim of security isolation. The flow below describes the routing policy.*
 
 ```mermaid
 flowchart TD
@@ -85,6 +93,10 @@ A measured set of deterministic-resource calls reported a median of approximatel
 [View the detailed technical evidence and limitations →](technical-evidence.md)
 
 ## Scope and maturity
+
+![Evidence boundary: measured synthetic demonstrations versus future customer validation](media/evidence-boundary.jpg)
+
+*Illustrative evidence-boundary diagram generated from project documentation using NotebookLM. Its internal reference labels are schematic; see [technical evidence](technical-evidence.md) for the public record.*
 
 This case study documents an implemented internal engineering system, not a certified production service or a customer deployment. Most validation used small or synthetic inputs. Real-world accuracy, sustained reliability, concurrency and workload-level cost savings remain to be measured. Some local model outputs were incorrect in tests, which is why verification and deterministic alternatives are essential.
 

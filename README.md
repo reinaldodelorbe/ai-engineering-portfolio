@@ -10,6 +10,8 @@ I am an applied generative AI engineer in training, developing practical agent s
 
 A local engineering gateway that routes requests to deterministic tools, specialist engines and local models through MCP, CLI and Python interfaces.
 
+![NEXO technical evidence dashboard](nexo/media/technical-evidence.png)
+
 **84 callable capabilities · 104 selectable resources · 115 passing gateway regression tests**
 
 *Figures are recorded at the December 27, 2026 engineering milestone; see the project case study for definitions, test scope and remaining limitations.*
