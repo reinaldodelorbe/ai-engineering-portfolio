@@ -27,7 +27,8 @@ Gates were local, offline and internal to the programme. Passing one gave no cre
 | Independent audit by a separate AI executor, older version | 35 component packages fully green (2,138 tests); 7 with bounded failures; 9 heavy suites exceeded the time limit |
 | Application suite of that older version | 200 passed, **87 failed**, 2 skipped; one root cause, a contract mismatch |
 | Mission and session manager, re-executed | 61 passed, 1 failed in a concurrency race where both contenders were safely refused |
-| Whole-path worker coordination, candidate branch | 236 passed, **14 failed**, 5 skipped |
+| Whole-path worker coordination, version used for the recovery candidate | 45 passed, including 2 of 2 end-to-end scenarios with a real worker process; one synthetic task, one machine |
+| Same component, separate and more advanced branch | 236 passed, **14 failed**, 5 skipped; the failures were in a watchdog suite that needed a missing folder, and the real-process cases were skipped |
 | Capabilities with verifiable functional evidence | 18 of 39 reviewed, each in isolation |
 | Local recovery candidate, application suite | 561 passed, 2 skipped; one test later found to depend on execution order |
 
@@ -58,10 +59,12 @@ Execution admission originally did not finish within 90 seconds and later took 4
 
 ## Remaining validation
 
-- Pass the physical end-to-end gate for the whole worker path.
+- Formally accept the whole worker path and connect it to the application.
 - Demonstrate multi-hour unattended operation and recovery after a real restart.
 - Demonstrate isolation between operating-system identities.
 - Add a trusted source to decide final mission states.
 - Complete owner acceptance of the recovered analysis and repair missions.
+
+**Correction, December 28, 2026:** an earlier edition said that the physical end-to-end gate for the worker path had failed. The records show that it passed 2 of 2 in the version used for the recovery candidate.
 
 The design prevents known duplicates and exposes unknown outcomes. It does not guarantee exactly-once effects in external systems. Source records are held privately by the owner.

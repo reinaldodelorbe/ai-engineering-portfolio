@@ -69,7 +69,7 @@ flowchart TB
 | --- | --- | --- |
 | Mission and session management | Durable lifecycle and controlled transitions | Accepted component; used in the local recovery candidate |
 | Queue and scheduling (shared) | Deterministic selection and a single claim | Accepted component; used in the local recovery candidate |
-| Delegation and workers | Bounded assignments, worker identity, contained processes | Accepted components; whole-path physical gate **failed** |
+| Delegation and workers | Bounded assignments, worker identity, contained processes | Accepted components; whole-path test with real processes passed 2 of 2 in isolation, not yet connected to the application |
 | Checkpoint and recovery | Verified reopening, replay without repeating work, reconciliation | Accepted components; no automatic start-up recovery |
 | Authority and policy | Allow, deny, or stop and escalate; owner approval of one exact proposal | Accepted components; used in the local recovery candidate |
 | Budget and stop governor | Decision before each further step; durable stop | Accepted component; no general financial governor |
