@@ -32,19 +32,6 @@ A local document-engineering pipeline for invoice field and line-item extraction
 - [Engineering case study and architecture](invoice-engine/)
 - [Technical evidence and validation boundaries](invoice-engine/technical-evidence.md)
 
-### [AI Agent Control Plane & Governance](control-plane/)
-
-A governance layer between what an AI agent proposes and what it may execute: authority, bounded delegation, worker supervision, stop control and recovery from unknown outcomes.
-
-![Seven facts an AI agent system must never confuse](control-plane/media/seven-facts.jpg)
-
-**48.0 s → 8.3 s work delivery · 131 governed delegations · 0 overlaps among 129 closed runs**
-
-*Delivery was measured on one workstation; delegation figures come from the separate governance gateway log, December 15 to 28, 2026. Components are tested individually and integration is partial; this is not a finished autonomous agent.*
-
-- [Engineering case study and architecture](control-plane/)
-- [Technical evidence and validation boundaries](control-plane/technical-evidence.md)
-
 ## Engineering interests
 
 - Agent tooling and Model Context Protocol (MCP)
